@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IEEE Student Branch STM</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333; }
+    header { background:#4696ff; color:white; padding:20px; text-align:center; }
+    nav { background:#003366; display:flex; justify-content:center; flex-wrap:wrap; }
+    nav a { color:white; padding:14px 20px; text-decoration:none; }
+    nav a:hover { background:#0055aa; }
+    section { padding:40px; max-width:1000px; margin:auto; }
+    h2 { color:#004aad; }
+    footer { background:#003366; color:white; text-align:center; padding:20px; }
+    .team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+    .card { background:white; padding:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    form input, form textarea { width:100%; padding:10px; margin:5px 0; }
+    form button { background:#004aad; color:white; padding:10px 20px; border:none; cursor:pointer; }
+    form button:hover { background:#0055aa; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Institute of Electrical and Electronics Engineers</h1>
+  <p>Advancing Technology for Humanity</p>
+</header>
+
+<nav>
+  <a href="#about">About IEEE</a>
+  <a href="#branch">IEEE SB STM</a>
+  <a href="#societies">Societies</a>
+  <a href="#committee">Committee</a>
+  <a href="#events">Events</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#membership">Membership</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About IEEE</h2>
+  <p>IEEE is the world’s largest technical professional organization dedicated to advancing technology for the benefit of humanity.</p>
+  <p><a href="https://www.ieee.org" target="_blank">Learn more at ieee.org</a></p>
+</section>
+
+<section id="branch">
+  <h2>About Our Student Branch</h2>
+   <p>Active Members: 30+ </p>
+  <p>The IEEE Student Branch at St. Thomas College of Engineering and Technology, Kannur (IEEE SB STM), established in December 2023, is a vibrant student-led community driven by innovation, learning, and impact.</p>
+  <p>Guided by Branch Counsellor <strong>Dr. Sreekesh Namboodiri T</strong>, the branch empowers students through workshops, hackathons, competitions, and collaborative projects.</p>
+  <p>We nurture curiosity, creativity, and collaboration while building technical expertise, leadership skills, and a strong professional network.</p>
+</section>
+
+<section id="societies">
+  <h2>Societies & Affinity Groups</h2>
+  <ul>
+    <li>Computer Society</li>
+    <li>Women in Engineering (WIE)</li>
+    <li>Power & Energy Society (PES)</li>
+  </ul>
+</section>
+
+<section id="committee">
+  <h2>Executive Committee</h2>
+  <div class="team-grid">
+    <div class="card"><h3>Chairperson</h3><p>Navaneeth Narayanan</p></div>
+    <div class="card"><h3>Vice Chair</h3><p>Sourav K K</p></div>
+    <div class="card"><h3>Secretary</h3><p>Sadarsh Santhosh Babu</p></div>
+  </div>
+</section>
+
+<section id="events">
+  <h2>Events & Activities</h2>
+  <p> Active Members: 30+ </p>
+  <p>Highlights include hands-on workshops, tech talks, hackathons, and Crescita pre-events (2023–25).</p>
+  <p>Our events foster learning, innovation, and community engagement, providing students with opportunities to develop technical skills, network with industry professionals, and collaborate on impactful projects.</p>
+  <p> Some of the events are :</p>
+  <img src="https://drive.google.com/file/d/1Mc-1i4ViSb5FgZCvHOmr4UDHdrNGf58r/view?usp=drive_link" alt="Introduction to UI/UX" style="width:100%; border-radius:8px; margin-top:20px;">
+  <img src="https://drive.google.com/file/d/1Fp4J8ULmRQHp6wO_tOV89PBBsGAETzNF/view?usp=drive_link" alt="A Workshop on Design and commissioning of solar power plants" style="width:100%; border-radius:8px; margin-top:20px;">
+</section>
+
+<section id="achievements">
+  <h2>Achievements</h2>
+  <p>Our branch has won multiple awards for innovation and leadership within IEEE Kerala Section and beyond.</p>
+</section>
+
+<section id="membership">
+  <h2>Membership</h2>
+  <p>Join IEEE to access resources, networking opportunities, and career growth.</p>
+  <p><a href="https://www.ieee.org/membership/join" target="_blank">Click here to join IEEE</a></p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="email" id="email" placeholder="Your Email"><br>
+    <textarea id="message" placeholder="Your Message"></textarea><br>
+    <button type="submit">Send</button>
+  </form>
+  <p>Email: <a href="mailto:ieeesb@stthomaskannur.ac.in">ieeesb@stthomaskannur.ac.in</a></p>
+  <p>Instagram: <a href="https://www.instagram.com/ieeesbstm" target="_blank">@ieeesbstm</a></p>
+  <p>Address: St. Thomas College of Engineering and Technology, Sivapuram P.O, Mattannur (via), Kannur - 670 702</p>
+</section>
+
+<footer>
+  <p>&copy; <span id="year"></span> IEEE Student Branch STM. All rights reserved.</p>
+</footer>
+
+<script>
+// Smooth scroll
+document.querySelectorAll('nav a').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href'))
+      .scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// Contact form validation
+function validateForm() {
+  const email = document.getElementById("email").value;
+  const message = document.getElementById("message").value;
+  if (!email.includes("@")) {
+    alert("Please enter a valid email.");
+    return false;
+  }
+  if (message.trim() === "") {
+    alert("Message cannot be empty.");
+    return false;
+  }
+  alert("Form submitted successfully!");
+  return true;
+}
+
+// Dynamic footer year
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
